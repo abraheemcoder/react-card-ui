@@ -71,7 +71,7 @@ const App = () => {
     {
       id: 7,
       brandLogo:
-        "https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg"   ,
+        "https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg",
       companyName: "Netflix",
       jobPostingTime: "2 days ago",
       jobRole: "Site Reliability Engineer",
